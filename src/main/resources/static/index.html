@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring AI Gemini Web App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Spring AI Gemini Web Application</h1>
+
+    <!-- 1. Token Configuration -->
+    <div class="container">
+        <h2>1. Configure Gemini API Token</h2>
+        <form id="token-form">
+            <input type="password" id="gemini-token" placeholder="Enter your Gemini API Token" required>
+            <button type="submit">Save Token</button>
+        </form>
+        <p id="token-status" class="status"></p>
+    </div>
+
+    <!-- 2. Chat Interface -->
+    <div class="container">
+        <h2>2. Chat with Gemini</h2>
+        <div id="chat-window">
+            <div id="chat-messages"></div>
+        </div>
+        <form id="chat-form">
+            <input type="text" id="chat-input" placeholder="Type your message..." required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <!-- 3. Document Processing -->
+    <div class="container">
+        <h2>3. Translate and Polish Markdown Document</h2>
+        <form id="document-form">
+            <textarea id="markdown-input" rows="10" placeholder="Paste your Markdown text here..."></textarea>
+            <div class="controls">
+                <label for="target-language">Target Language:</label>
+                <select id="target-language">
+                    <option value="Chinese">Chinese</option>
+                    <option value="English">English</option>
+                    <option value="Spanish">Spanish</option>
+                    <option value="French">French</option>
+                    <option value="German">German</option>
+                    <option value="Japanese">Japanese</option>
+                </select>
+                <button type="submit">Process Document</button>
+            </div>
+        </form>
+        <h3>Processed Document:</h3>
+        <pre id="document-output"></pre>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
